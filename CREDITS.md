@@ -37,6 +37,7 @@ This repo only exists because of other people's work. If your name is missing or
 ## Mechanics, subclassing, fixes
 - **Stefan (stefanw1337)**: mod-subclass, The Twins / Thin Twins, Two-Headed Ogre and its helmet system.
 - **Aspollon**: client fixes.
+- **ilusixn**: Dreamtalon (race 64): retail sabretooth raptor (Blizzard Entertainment) made a player race.
 - **ilusixn**: CoA Custom integration, the Retail adapter (Worgen / Dracthyr forms), animation and seating fixes, racials, armour fit,
   release engineering (built with Claude Code).
 

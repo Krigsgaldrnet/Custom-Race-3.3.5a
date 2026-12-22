@@ -11,6 +11,7 @@ Ids are the `ChrRaces.dbc` ids (`server/dbc/ChrRaces.dbc`). Pairs like 68/69 are
 ## Esteria and later ports
 | Id | Race | Source |
 |---|---|---|
+| 64 | **Dreamtalon (new 2026-12-22, male only)** | Blizzard retail model, ilusixn |
 | 66 | Highmountain Tauren | Kalibros (Esteria) |
 | 67 | Mechagnome | Esteria |
 | 68/69 | Earthen | Esteria |
